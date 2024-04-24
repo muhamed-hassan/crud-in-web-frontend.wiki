@@ -1,6 +1,6 @@
 * [How to run](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/How-to-run)
 
-* Used HTML template
+* [Used HTML template](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/Used-HTML-template)
 
 * Wireframes
 
