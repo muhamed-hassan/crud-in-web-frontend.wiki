@@ -11,4 +11,4 @@
   - [View bank account](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/View-bank-account-flow)
   - [Update bank account](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/Update-bank-account-flow)
   - [Remove bank account](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/Remove-bank-account-flow)
-  - View bank accounts in pages
+  - [View bank accounts in pages](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/View-bank-accounts-in-pages-flow)
