@@ -1,0 +1,14 @@
+* [How to run](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/How-to-run)
+
+* Used HTML template
+
+* Wireframes
+
+* Navigation plan
+
+* Live app screens:
+  - Open bank account
+  - View bank account
+  - Update bank account
+  - Remove bank account
+  - View bank accounts in pages
