@@ -8,7 +8,7 @@
 
 * Live app screens:
   - [Open bank account](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/Open-bank-account-flow)
-  - View bank account
+  - [View bank account](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/View-bank-account-flow)
   - Update bank account
   - Remove bank account
   - View bank accounts in pages
