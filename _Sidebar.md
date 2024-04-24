@@ -4,7 +4,7 @@
 
 * [Wireframes](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/Wireframes)
 
-* Navigation plan
+* [Navigation plan](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/Navigation-plan)
 
 * Live app screens:
   - Open bank account
