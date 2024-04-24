@@ -2,7 +2,7 @@
 
 * [Used HTML template](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/Used-HTML-template)
 
-* Wireframes
+* [Wireframes](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/Wireframes)
 
 * Navigation plan
 
