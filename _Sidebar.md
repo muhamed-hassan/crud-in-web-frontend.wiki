@@ -7,7 +7,7 @@
 * [Navigation plan](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/Navigation-plan)
 
 * Live app screens:
-  - Open bank account
+  - [Open bank account](https://github.com/muhamed-hassan/web-frontend-poc-in-js/wiki/Open-bank-account-flow)
   - View bank account
   - Update bank account
   - Remove bank account
