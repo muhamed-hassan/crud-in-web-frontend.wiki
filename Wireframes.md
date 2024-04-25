@@ -1,3 +1,5 @@
+# What is a [wireframe](https://en.wikipedia.org/wiki/Website_wireframe)?
+
 ![1 - Main - content](https://github.com/muhamed-hassan/web-frontend-poc-in-js/assets/17825804/ab2d8cec-b425-444d-984e-b28d4a0bc547)
 
 ***
