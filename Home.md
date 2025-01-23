@@ -17,3 +17,6 @@ A web-frontend POC in plain Javascript to see later the benefit of using [React]
 # Prerequisite:
 
 [Backend-system](https://github.com/muhamed-hassan/customer-service-api) should be up and running.
+
+![JavaScript-Symbol](https://github.com/user-attachments/assets/8d83bd13-e335-4e89-8a25-ea53ff4c1858)
+
