@@ -1,3 +1,5 @@
+![the_haven_king_by_thegreykings_dgkzo03-414w-2x](https://github.com/user-attachments/assets/c3f69b9f-1dee-4260-8388-c808794c0f4f)
+
 # Why React?
 
 A web-frontend POC in plain Javascript to see later the benefit of using [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)) as a development framework like:
